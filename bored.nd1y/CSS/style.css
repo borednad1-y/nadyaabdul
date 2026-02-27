@@ -1,0 +1,43 @@
+h1{
+			color:firebrick;
+			font-family: cursive;
+			font-size: 45px;
+
+		}
+		h2{
+			color:orchid;
+			front-family:monospace;
+			font-size: 30px;
+		}
+		h3{
+			color: beige;
+			font-family: revert;
+			font-size: 27px;
+		}
+		/*body{
+			background-color:lightcoral;
+			background-image: url(formula.jpg);
+			background-repeat:no-repeat;
+			background-size:cover;
+		}*/
+		ul{
+			color:blueviolet;
+			font-size:20px;
+			font-family: fantasy;
+		}
+		ol{
+			color:deepskyblue;
+			font-family: cursive;
+			font-size: 20px;
+		}
+		
+		a:link{
+          color: black;
+		}
+		a:hover{
+			color:indianred;
+		}
+		a:active{
+			color: blueviolet;
+		}
+		
